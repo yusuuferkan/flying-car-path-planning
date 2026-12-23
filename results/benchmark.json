@@ -1,0 +1,164 @@
+{
+  "maps": 500,
+  "rrt_maps": 100,
+  "known": {
+    "astar": {
+      "n": 500,
+      "success": 1.0,
+      "sec_median": 0.0047739794999870355,
+      "expanded_median": 433.0,
+      "energy_vs_astar_mean": 1.0,
+      "energy_vs_astar_p90": 1.0
+    },
+    "astar_smooth": {
+      "n": 500,
+      "success": 1.0,
+      "sec_median": 0.008486583499689004,
+      "expanded_median": 433.0,
+      "energy_vs_astar_mean": 0.9608379304139266,
+      "energy_vs_astar_p90": 0.9824928518586113
+    },
+    "wastar_1.5": {
+      "n": 500,
+      "success": 1.0,
+      "sec_median": 0.0009300835001795349,
+      "expanded_median": 82.0,
+      "energy_vs_astar_mean": 1.034259199359211,
+      "energy_vs_astar_p90": 1.0804240537080794
+    },
+    "wastar_3.0": {
+      "n": 500,
+      "success": 1.0,
+      "sec_median": 0.0007478124998669955,
+      "expanded_median": 66.5,
+      "energy_vs_astar_mean": 1.0703686531262002,
+      "energy_vs_astar_p90": 1.1670279737759166
+    },
+    "rrt_star": {
+      "n": 100,
+      "success": 1.0,
+      "sec_median": 2.6515835415002584,
+      "expanded_median": 2205.0,
+      "energy_vs_astar_mean": 1.1960608727801778,
+      "energy_vs_astar_p90": 1.295478133426955
+    }
+  },
+  "unknown": {
+    "replan_3d": {
+      "n": 500,
+      "success": 1.0,
+      "plan_sec_median": 0.013079333499945278,
+      "wall_sec_median": 0.09273010400011117,
+      "replans_median": 6.0,
+      "collisions_median": 0.0,
+      "length_median": 640.4163056034262,
+      "energy_vs_oracle_mean": 1.02632330818323,
+      "energy_vs_oracle_median": 1.0,
+      "energy_vs_oracle_p90": 1.064197441973891,
+      "fail_reasons": []
+    },
+    "replan_layer3": {
+      "n": 500,
+      "success": 1.0,
+      "plan_sec_median": 0.006373166999992463,
+      "wall_sec_median": 0.08701579149987992,
+      "replans_median": 3.0,
+      "collisions_median": 0.0,
+      "length_median": 727.3401871576773,
+      "energy_vs_oracle_mean": 1.3041133044308004,
+      "energy_vs_oracle_median": 1.3002050505591496,
+      "energy_vs_oracle_p90": 1.4238494114898073,
+      "fail_reasons": []
+    },
+    "bug2_layer3": {
+      "n": 500,
+      "success": 0.996,
+      "plan_sec_median": 0.0009737504999520752,
+      "wall_sec_median": 0.000981145999958244,
+      "replans_median": 0.0,
+      "collisions_median": 0.0,
+      "length_median": 831.2741699796952,
+      "energy_vs_oracle_mean": 1.5841274823901978,
+      "energy_vs_oracle_median": 1.473030039225772,
+      "energy_vs_oracle_p90": 2.01607142765436,
+      "fail_reasons": [
+        "circled the obstacle (goal unreachable at this altitude)"
+      ]
+    },
+    "bug2_layer1": {
+      "n": 500,
+      "success": 0.994,
+      "plan_sec_median": 0.0011420419996284181,
+      "wall_sec_median": 0.0011460830000942224,
+      "replans_median": 0.0,
+      "collisions_median": 0.0,
+      "length_median": 850.7106781186548,
+      "energy_vs_oracle_mean": 1.527581047680404,
+      "energy_vs_oracle_median": 1.3650598720885003,
+      "energy_vs_oracle_p90": 2.2204058969550458,
+      "fail_reasons": [
+        "circled the obstacle (goal unreachable at this altitude)"
+      ]
+    }
+  },
+  "sensor_range": {
+    "30": {
+      "success": 1.0,
+      "energy_vs_oracle_mean": 1.0711188987437432,
+      "replans_median": 7.5,
+      "map_known_mean": 0.07926812500000001
+    },
+    "60": {
+      "success": 1.0,
+      "energy_vs_oracle_mean": 1.0547269827908334,
+      "replans_median": 7.0,
+      "map_known_mean": 0.12426937500000002
+    },
+    "100": {
+      "success": 1.0,
+      "energy_vs_oracle_mean": 1.0430441421707797,
+      "replans_median": 7.0,
+      "map_known_mean": 0.19482906249999998
+    },
+    "150": {
+      "success": 1.0,
+      "energy_vs_oracle_mean": 1.0364536545515484,
+      "replans_median": 6.0,
+      "map_known_mean": 0.2515596875
+    },
+    "300": {
+      "success": 1.0,
+      "energy_vs_oracle_mean": 1.0334164392213594,
+      "replans_median": 6.0,
+      "map_known_mean": 0.39851
+    }
+  },
+  "diversion": {
+    "charger": {
+      "n": 2498,
+      "nearest_differs": 0.06244995996797438,
+      "extra_energy_when_differs_mean": 0.12237838843797832,
+      "extra_energy_overall_mean": 0.007642525458896965
+    },
+    "hospital": {
+      "n": 2499,
+      "nearest_differs": 0.0584233693477391,
+      "extra_energy_when_differs_mean": 0.0876097988871243,
+      "extra_energy_overall_mean": 0.005118459638863603
+    }
+  },
+  "mission": {
+    "fixed 45 % threshold, nearest by distance": {
+      "stranded": 0.618,
+      "delivered_share": 0.6983333333333334,
+      "charges_mean": 0.974,
+      "energy_completed_mean": 3016.0806186822942
+    },
+    "energy reserve, nearest by energy": {
+      "stranded": 0.002,
+      "delivered_share": 0.9986666666666667,
+      "charges_mean": 2.898,
+      "energy_completed_mean": 3411.639655373397
+    }
+  }
+}
